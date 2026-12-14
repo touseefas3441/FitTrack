@@ -1,0 +1,17 @@
+
+# Local database configuration
+db.php
+
+# Temporary testing files
+test_db.php
+
+# Environment and secret files
+.env
+.env.*
+
+# Composer dependencies
+/vendor/
+
+# Operating system files
+.DS_Store
+Thumbs.db
